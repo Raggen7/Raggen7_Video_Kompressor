@@ -1,8 +1,12 @@
 # Raggen7 Video Kompressor
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Video_Kompressor/releases/latest)** · v7.6.2
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Video_Kompressor/releases/latest)** · v7.7.2
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/videokompressor.mp4)
+
+[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/videokompressor_manual.html)
+
+![Raggen7 Video Kompressor, screenshot 1](bilder/rutenett.webp)
 
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
 
@@ -11,8 +15,8 @@ Mindre videofiler med ett valg, eller rett fra høyreklikk til e-post og MMS.
 Velg videoene, velg hva du vil oppnå, og trykk Start. Du ser hvor store de nye filene blir før du starter, og originalene røres ikke. Eller høyreklikk en video i Utforskeren og få den klar til e-post, MMS eller arkiv.
 ## Dette kan programmet
 - Høyreklikk en video: komprimer og send til e-post, MMS, arkiv eller dine egne valg
-- Ferdige valg for arkiv, mobil, deling og minst mulig fil
-- Skriv ønsket størrelse i MB, så ordner programmet resten
+- Fire ferdige valg: arkiv, anbefalt, minst mulig og send
+- Send til e-post, chat eller MMS, eller skriv ønsket størrelse i MB
 - Slå sammen videoer og klipp bort det du ikke vil ha
 - Gjør gamle formater om til MP4, MKV eller MOV uten kvalitetstap
 - Hent ut lyd eller bilder, legg til logo og tekst
@@ -42,8 +46,8 @@ Smaller videos with one choice, or straight from right-click to e-mail and MMS.
 Choose your videos, pick what you want to achieve, and press Start. You see how large the new files will be before you start, and the originals are left alone. Or right-click a video in File Explorer and have it ready for e-mail, MMS or your archive.
 ## What it does
 - Right-click a video: compress and send to e-mail, MMS, archive or your own entries
-- Ready-made choices for archive, mobile, sharing and smallest file
-- Type the size you want in MB and the program does the rest
+- Four ready-made choices: archive, recommended, smallest and send
+- Send by e-mail, chat or MMS, or type the size you want in MB
 - Join videos and cut away what you do not want
 - Convert old formats to MP4, MKV or MOV without quality loss
 - Extract sound or images, add a logo and text
