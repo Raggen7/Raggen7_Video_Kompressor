@@ -1,6 +1,6 @@
 # Raggen7 Video Kompressor
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Video_Kompressor/releases/latest)** · v7.8.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Video_Kompressor/releases/latest)** · v7.11.1
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/videokompressor.mp4)
 
@@ -15,7 +15,8 @@ Mindre videofiler med ett valg, eller rett fra høyreklikk til e-post og MMS.
 Velg videoene, velg hva du vil oppnå, og trykk Start. Du ser hvor store de nye filene blir før du starter, og originalene røres ikke. Eller høyreklikk en video i Utforskeren og få den klar til e-post, MMS eller arkiv.
 ## Dette kan programmet
 - Høyreklikk en video: komprimer og send til e-post, MMS, arkiv eller dine egne valg
-- Fire ferdige valg: arkiv, anbefalt, minst mulig og send
+- Ferdige valg for YouTube, Facebook og Instagram, med anslått størrelse og tid
+- Arkiv, anbefalt, minst mulig og send
 - Send til e-post, chat eller MMS, eller skriv ønsket størrelse i MB
 - Slå sammen videoer og klipp bort det du ikke vil ha
 - Gjør gamle formater om til MP4, MKV eller MOV uten kvalitetstap
@@ -46,7 +47,8 @@ Smaller videos with one choice, or straight from right-click to e-mail and MMS.
 Choose your videos, pick what you want to achieve, and press Start. You see how large the new files will be before you start, and the originals are left alone. Or right-click a video in File Explorer and have it ready for e-mail, MMS or your archive.
 ## What it does
 - Right-click a video: compress and send to e-mail, MMS, archive or your own entries
-- Four ready-made choices: archive, recommended, smallest and send
+- Ready-made choices for YouTube, Facebook and Instagram, with estimated size and time
+- Archive, recommended, smallest and send
 - Send by e-mail, chat or MMS, or type the size you want in MB
 - Join videos and cut away what you do not want
 - Convert old formats to MP4, MKV or MOV without quality loss
@@ -71,4 +73,4 @@ Bugs or questions: raggen7@live.no
 
 Mindre videofiler med ett valg, eller rett fra høyreklikk til e-post og MMS. / Smaller videos with one choice, or straight from right-click to e-mail and MMS.
 
-#Video #Photos #Bilder #Windows #Raggen7
+#Video #YouTube #Photos #Bilder #Windows #Raggen7
