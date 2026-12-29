@@ -1,6 +1,6 @@
 # Raggen7 Video Kompressor
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Video_Kompressor/releases/latest)** · v7.11.1
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Video_Kompressor/releases/latest)** · v7.12.0
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/videokompressor.mp4)
 
@@ -18,6 +18,7 @@ Velg videoene, velg hva du vil oppnå, og trykk Start. Du ser hvor store de nye 
 - Ferdige valg for YouTube, Facebook og Instagram, med anslått størrelse og tid
 - Arkiv, anbefalt, minst mulig og send
 - Send til e-post, chat eller MMS, eller skriv ønsket størrelse i MB
+- Skriv største filstørrelse, for eksempel 24 MB til Messenger, og se hva du får
 - Slå sammen videoer og klipp bort det du ikke vil ha
 - Gjør gamle formater om til MP4, MKV eller MOV uten kvalitetstap
 - Hent ut lyd eller bilder, legg til logo og tekst
@@ -50,6 +51,7 @@ Choose your videos, pick what you want to achieve, and press Start. You see how 
 - Ready-made choices for YouTube, Facebook and Instagram, with estimated size and time
 - Archive, recommended, smallest and send
 - Send by e-mail, chat or MMS, or type the size you want in MB
+- Type a largest file size, for instance 24 MB for Messenger, and see what you get
 - Join videos and cut away what you do not want
 - Convert old formats to MP4, MKV or MOV without quality loss
 - Extract sound or images, add a logo and text
